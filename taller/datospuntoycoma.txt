@@ -1,0 +1,4 @@
+nombre;edad;ciudad
+Laura;22;Bogota
+Carlos;30;Medellin
+Ana;19;Cali

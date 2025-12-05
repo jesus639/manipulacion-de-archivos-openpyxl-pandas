@@ -1,0 +1,3 @@
+Producto C aumento su cantidad.
+Revisar los datos del producto B.
+Traer mas productos del A.
